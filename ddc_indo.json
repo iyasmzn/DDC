@@ -2,125 +2,129 @@
   {
     "id": "0xx",
     "number": "000",
-    "description": "Generalities",
+    "description": "Umum",
     "subordinates": [
       {
         "id": "00x",
         "number": "000",
-        "description": "Generalities and computer science",
+        "description": "Umum dan ilmu komputer",
         "subordinates": [
           {
             "id": "001",
             "number": "001",
-            "description": "Knowledge",
+            "description": "Pengetahuan",
             "subordinates": [
               {
                 "id": "001.1",
                 "number": "001.1",
-                "description": "Intellectual Life"
+                "description": "Kehidupan intelektual"
               },
               {
                 "id": "001.2",
                 "number": "001.2",
-                "description": "Scholarship and Learning"
+                "description": "Beasiswa dan pembelajaran"
               },
-              { "id": "001.3", "number": "001.3", "description": "Humanities" },
-              { "id": "001.4", "number": "001.4", "description": "Research" },
+              { "id": "001.3", "number": "001.3", "description": "Humaniora" },
+              { "id": "001.4", "number": "001.4", "description": "Penelitian" },
               {
                 "id": "001.9",
                 "number": "001.9",
-                "description": "Controversial knowledge"
+                "description": "Pengetahuan kontroversial"
               }
             ]
           },
-          { "id": "002", "number": "002", "description": "The book" },
-          { "id": "003", "number": "003", "description": "Systems" },
+          { "id": "002", "number": "002", "description": "Buku" },
+          { "id": "003", "number": "003", "description": "Sistem" },
           {
             "id": "004",
             "number": "004",
-            "description": "Data processing, Computer science",
+            "description": "Pemrosesan data, Ilmu komputer",
             "subordinates": [
               {
                 "id": "004.1",
                 "number": "004.1",
-                "description": "General works on specific types of computers"
+                "description": "Karya umum tentang jenis komputer tertentu"
               },
               {
                 "id": "004.2",
                 "number": "004.2",
-                "description": "Systems analysis and design, computer architecture"
+                "description": "Analisis sistem dan desain, arsitektur komputer"
               },
-              { "id": "004.5", "number": "004.5", "description": "Storage" },
+              {
+                "id": "004.5",
+                "number": "004.5",
+                "description": "Penyimpanan"
+              },
               {
                 "id": "004.6",
                 "number": "004.6",
-                "description": "Interfacing and communications"
+                "description": "Antarmuka dan komunikasi"
               },
-              { "id": "004.7", "number": "004.7", "description": "Peripherals" }
+              { "id": "004.7", "number": "004.7", "description": "Periferal" }
             ]
           },
           {
             "id": "005",
             "number": "005",
-            "description": "Computer programming, programs, data",
+            "description": "Pemrograman komputer, program, data",
             "subordinates": [
               {
                 "id": "005.1",
                 "number": "005.1",
-                "description": "Programming"
+                "description": "Pemrograman"
               },
               {
                 "id": "005.2",
                 "number": "005.2",
-                "description": "Programming for specific types of computers"
+                "description": "Pemrograman untuk jenis komputer tertentu"
               },
-              { "id": "005.3", "number": "005.3", "description": "Programs" },
+              { "id": "005.3", "number": "005.3", "description": "Program" },
               {
                 "id": "005.4",
                 "number": "005.4",
-                "description": "Systems programming and programs"
+                "description": "Pemrograman sistem dan program"
               },
               {
                 "id": "005.6",
                 "number": "005.6",
-                "description": "Microprogramming and microprograms"
+                "description": "Mikroprogram dan mikroprograming"
               },
               {
                 "id": "005.7",
                 "number": "005.7",
-                "description": "Data in computer systems"
+                "description": "Data dalam sistem komputer"
               },
               {
                 "id": "005.8",
                 "number": "005.8",
-                "description": "Data security"
+                "description": "Keamanan data"
               }
             ]
           },
           {
             "id": "006",
             "number": "006",
-            "description": "Special computer methods",
+            "description": "Metode komputer khusus",
             "subordinates": [
               {
                 "id": "006.3",
                 "number": "006.3",
-                "description": "Artificial intelligence"
+                "description": "Kecerdasan buatan"
               },
               {
                 "id": "006.4",
                 "number": "006.4",
-                "description": "Computer pattern recognition"
+                "description": "Pengenalan pola komputer"
               },
               {
                 "id": "006.5",
                 "number": "006.5",
-                "description": "Computer sound synthesis"
+                "description": "Sintesis suara komputer"
               },
               {
                 "id": "006.6",
                 "number": "006.6",
-                "description": "Computer graphics"
+                "description": "Grafik komputer"
               }
             ]
           }
@@ -129,201 +133,201 @@
       {
         "id": "01x",
         "number": "010",
-        "description": "Bibliography",
+        "description": "Bibliografi",
         "subordinates": [
-          { "id": "010", "number": "010", "description": "Bibliography" },
+          { "id": "010", "number": "010", "description": "Bibliografi" },
           {
             "id": "011",
             "number": "011",
-            "description": "Bibliographies",
+            "description": "Bibliografi umum",
             "subordinates": [
               {
                 "id": "011.6",
                 "number": "011.6",
-                "description": "General bibliographies of works for specific kinds of users"
+                "description": "Bibliografi umum untuk jenis pengguna tertentu"
               }
             ]
           },
-          { "id": "012", "number": "012", "description": "Of individuals" },
+          { "id": "012", "number": "012", "description": "Tentang individu" },
           {
             "id": "013",
             "number": "013",
-            "description": "Of works by specific classes of authors"
+            "description": "Karya oleh kelas penulis tertentu"
           },
           {
             "id": "014",
             "number": "014",
-            "description": "Of anonymous and pseudonymous works"
+            "description": "Karya anonim dan samaran"
           },
           {
             "id": "015",
             "number": "015",
-            "description": "Of works from specific places"
+            "description": "Karya dari tempat tertentu"
           },
           {
             "id": "016",
             "number": "016",
-            "description": "Of works on specific subjects"
+            "description": "Karya tentang subjek tertentu"
           },
           {
             "id": "017",
             "number": "017",
-            "description": "General subject catalogs"
+            "description": "Katalog subjek umum"
           },
           {
             "id": "018",
             "number": "018",
-            "description": "Catalogs arranged by author and date"
+            "description": "Katalog berdasarkan penulis dan tanggal"
           },
-          { "id": "019", "number": "019", "description": "Dictionary catalogs" }
+          { "id": "019", "number": "019", "description": "Katalog kamus" }
         ]
       },
       {
         "id": "02x",
         "number": "020",
-        "description": "Library and information sciences",
+        "description": "Ilmu perpustakaan dan informasi",
         "subordinates": [
           {
             "id": "020",
             "number": "020",
-            "description": "Library and information sciences"
+            "description": "Ilmu perpustakaan dan informasi"
           },
           {
             "id": "021",
             "number": "021",
-            "description": "Relationships of libraries, archives, information centers",
+            "description": "Hubungan perpustakaan, arsip, pusat informasi",
             "subordinates": [
               {
                 "id": "021.2",
                 "number": "021.2",
-                "description": "Relationships with the community"
+                "description": "Hubungan dengan komunitas"
               },
               {
                 "id": "021.6",
                 "number": "021.6",
-                "description": "Cooperation and networks"
+                "description": "Kerja sama dan jaringan"
               },
               {
                 "id": "021.7",
                 "number": "021.7",
-                "description": "Promotion of libraries, archives, information centers"
+                "description": "Promosi perpustakaan, arsip, pusat informasi"
               },
               {
                 "id": "021.8",
                 "number": "021.8",
-                "description": "Relationships with government"
+                "description": "Hubungan dengan pemerintah"
               }
             ]
           },
           {
             "id": "022",
             "number": "022",
-            "description": "Administration of the physical plant"
+            "description": "Pengelolaan fasilitas fisik"
           },
           {
             "id": "023",
             "number": "023",
-            "description": "Personnel administration"
+            "description": "Administrasi kepegawaian"
           },
           {
             "id": "025",
             "number": "025",
-            "description": "Library operations",
+            "description": "Operasi perpustakaan",
             "subordinates": [
               {
                 "id": "025.1",
                 "number": "025.1",
-                "description": "Administration"
+                "description": "Administrasi"
               },
               {
                 "id": "025.2",
                 "number": "025.2",
-                "description": "Collection development and acquisitions"
+                "description": "Akuisisi dan pengembangan koleksi"
               },
               {
                 "id": "025.3",
                 "number": "025.3",
-                "description": "Bibliographic analysis and control"
+                "description": "Analisis dan kontrol bibliografis"
               },
               {
                 "id": "025.4",
                 "number": "025.4",
-                "description": "Subject analysis and control"
+                "description": "Analisis dan kontrol subjek"
               },
               {
                 "id": "025.5",
                 "number": "025.5",
-                "description": "Services to users"
+                "description": "Layanan bagi pengguna"
               },
               {
                 "id": "025.6",
                 "number": "025.6",
-                "description": "Circulation services"
+                "description": "Layanan sirkulasi"
               },
               {
                 "id": "025.7",
                 "number": "025.7",
-                "description": "Physical preparation for storage"
+                "description": "Persiapan fisik untuk penyimpanan"
               },
               {
                 "id": "025.8",
                 "number": "025.8",
-                "description": "Maintenance and preservation of collections"
+                "description": "Pemeliharaan dan pelestarian koleksi"
               }
             ]
           },
           {
             "id": "026",
             "number": "026",
-            "description": "Libraries for specific subjects"
+            "description": "Perpustakaan untuk subjek khusus"
           },
           {
             "id": "027",
             "number": "027",
-            "description": "General libraries",
+            "description": "Perpustakaan umum",
             "subordinates": [
               {
                 "id": "027.4",
                 "number": "027.4",
-                "description": "Public libraries"
+                "description": "Perpustakaan publik"
               },
               {
                 "id": "027.5",
                 "number": "027.5",
-                "description": "Government libraries"
+                "description": "Perpustakaan pemerintah"
               },
               {
                 "id": "027.6",
                 "number": "027.6",
-                "description": "Libraries for special groups and organizations"
+                "description": "Perpustakaan untuk kelompok dan organisasi khusus"
               },
               {
                 "id": "027.7",
                 "number": "027.7",
-                "description": "College and university libraries"
+                "description": "Perpustakaan perguruan tinggi dan universitas"
               },
               {
                 "id": "027.8",
                 "number": "027.8",
-                "description": "School libraries"
+                "description": "Perpustakaan sekolah"
               }
             ]
           },
           {
             "id": "028",
             "number": "028",
-            "description": "Reading and use of other information media",
+            "description": "Membaca dan penggunaan media informasi lainnya",
             "subordinates": [
-              { "id": "028.1", "number": "028.1", "description": "Reviews" },
+              { "id": "028.1", "number": "028.1", "description": "Ulasan" },
               {
                 "id": "028.5",
                 "number": "028.5",
-                "description": "Reading and use of other information media by children and young adults"
+                "description": "Penggunaan media informasi oleh anak dan remaja"
               },
               {
                 "id": "028.7",
                 "number": "028.7",
-                "description": "Use of books and other media as sources of information"
+                "description": "Penggunaan buku dan media lain sebagai sumber informasi"
               }
             ]
           }
@@ -332,315 +336,339 @@
       {
         "id": "03x",
         "number": "030",
-        "description": "General encyclopedic works",
+        "description": "Karya ensiklopedis umum",
         "subordinates": [
           {
             "id": "030",
             "number": "030",
-            "description": "General Encyclopedic works. ie. Britannica"
+            "description": "Karya ensiklopedis umum, mis. Britannica"
           },
           {
             "id": "031",
             "number": "031",
-            "description": "American. ie. Americana"
+            "description": "Amerika, mis. Americana"
           },
-          { "id": "032", "number": "032", "description": "In English" },
+          {
+            "id": "032",
+            "number": "032",
+            "description": "Dalam bahasa Inggris"
+          },
           {
             "id": "033",
             "number": "033",
-            "description": "In other Germanic languages"
+            "description": "Dalam bahasa Jermanik lainnya"
           },
           {
             "id": "034",
             "number": "034",
-            "description": "In French,  Provençal,  Catalon"
+            "description": "Dalam bahasa Prancis, Provençal, Catalan"
           },
           {
             "id": "035",
             "number": "035",
-            "description": "In Italian, Romanian, Rhaeto-Romanic"
+            "description": "Dalam bahasa Italia, Rumania, Rhaeto-Romanic"
           },
           {
             "id": "036",
             "number": "036",
-            "description": "In Spanish and Portuguese"
+            "description": "Dalam bahasa Spanyol dan Portugis"
           },
           {
             "id": "037",
             "number": "037",
-            "description": "In Slavic Languages"
+            "description": "Dalam bahasa Slavia"
           },
           {
             "id": "038",
             "number": "038",
-            "description": "In Scandinavian languages"
+            "description": "Dalam bahasa Skandinavia"
           },
-          { "id": "039", "number": "039", "description": "In other languages" }
+          {
+            "id": "039",
+            "number": "039",
+            "description": "Dalam bahasa lainnya"
+          }
         ]
       },
-      { "id": "04x", "number": "040", "description": "Unassigned" },
+      { "id": "04x", "number": "040", "description": "Tidak digunakan" },
       {
         "id": "05x",
         "number": "050",
-        "description": "General serials and their indexes",
+        "description": "Terbitan berseri umum dan indeksnya",
         "subordinates": [
           {
             "id": "050",
             "number": "050",
-            "description": "General serials and their indexes",
+            "description": "Terbitan berseri umum dan indeksnya",
             "subordinates": [
               {
                 "id": "050.9",
                 "number": "050.9",
-                "description": "Historical, geographic, persons treatment"
+                "description": "Perawatan historis, geografis, tokoh"
               }
             ]
           },
-          { "id": "051", "number": "051", "description": "American" },
-          { "id": "052", "number": "052", "description": "In English" },
+          { "id": "051", "number": "051", "description": "Amerika" },
+          {
+            "id": "052",
+            "number": "052",
+            "description": "Dalam bahasa Inggris"
+          },
           {
             "id": "053",
             "number": "053",
-            "description": "In other Germanic languages"
+            "description": "Dalam bahasa Jermanik lainnya"
           },
           {
             "id": "054",
             "number": "054",
-            "description": "In French, Provençal, Catalon"
+            "description": "Dalam bahasa Prancis, Provençal, Catalan"
           },
           {
             "id": "055",
             "number": "055",
-            "description": "In Italian, Romanian, Rhaeto-Romanic"
+            "description": "Dalam bahasa Italia, Rumania, Rhaeto-Romanic"
           },
           {
             "id": "056",
             "number": "056",
-            "description": "In Spanish and Portuguese"
+            "description": "Dalam bahasa Spanyol dan Portugis"
           },
           {
             "id": "057",
             "number": "057",
-            "description": "In Slavic Languages"
+            "description": "Dalam bahasa Slavia"
           },
           {
             "id": "058",
             "number": "058",
-            "description": "In Scandinavian languages"
+            "description": "Dalam bahasa Skandinavia"
           },
-          { "id": "059", "number": "059", "description": "In other languages" }
+          {
+            "id": "059",
+            "number": "059",
+            "description": "Dalam bahasa lainnya"
+          }
         ]
       },
       {
         "id": "06x",
         "number": "060",
-        "description": "General organizations and museology",
+        "description": "Organisasi umum dan museologi",
         "subordinates": [
           {
             "id": "060",
             "number": "060",
-            "description": "General organizations and museology",
+            "description": "Organisasi umum dan museologi",
             "subordinates": [
               {
                 "id": "060.4",
                 "number": "060.4",
-                "description": "General rules of order (Parliamentary procedure)"
+                "description": "Aturan umum pertemuan (Prosedur parlementer)"
               },
               {
                 "id": "060.9",
                 "number": "060.9",
-                "description": "Historical and persons treatment"
+                "description": "Perawatan historis dan tokoh"
               }
             ]
           },
-          { "id": "061", "number": "061", "description": "In North America" },
+          { "id": "061", "number": "061", "description": "Di Amerika Utara" },
           {
             "id": "062",
             "number": "062",
-            "description": "In British Isles; In England"
+            "description": "Di Kepulauan Inggris; Di Inggris"
           },
           {
             "id": "063",
             "number": "063",
-            "description": "In central Europe; In Germany"
+            "description": "Di Eropa Tengah; Di Jerman"
           },
           {
             "id": "064",
             "number": "064",
-            "description": "In France and Monaco"
+            "description": "Di Prancis dan Monako"
           },
           {
             "id": "065",
             "number": "065",
-            "description": "In Italy and adjacent territories"
+            "description": "Di Italia dan wilayah sekitarnya"
           },
           {
             "id": "066",
             "number": "066",
-            "description": "In Iberian Peninsula and adjacent islands"
+            "description": "Di Semenanjung Iberia dan pulau sekitarnya"
           },
           {
             "id": "067",
             "number": "067",
-            "description": "In eastern Europe; In Soviet Union"
+            "description": "Di Eropa Timur; Di Uni Soviet"
           },
-          { "id": "068", "number": "068", "description": "In other areas" },
+          { "id": "068", "number": "068", "description": "Di wilayah lainnya" },
           {
             "id": "069",
             "number": "069",
-            "description": "Museology (Museum science)"
+            "description": "Museologi (Ilmu museum)"
           }
         ]
       },
       {
         "id": "07x",
         "number": "070",
-        "description": "News media, journalism, publishing",
+        "description": "Media berita, jurnalisme, penerbitan",
         "subordinates": [
           {
             "id": "070",
             "number": "070",
-            "description": "News media, journalism, publishing",
+            "description": "Media berita, jurnalisme, penerbitan",
             "subordinates": [
               {
                 "id": "070.1",
                 "number": "070.1",
-                "description": "Documentary media, educational media, news media"
+                "description": "Media dokumenter, media pendidikan, media berita"
               },
-              { "id": "070.4", "number": "070.4", "description": "Journalism" },
-              { "id": "070.5", "number": "070.5", "description": "Publishing" },
+              { "id": "070.4", "number": "070.4", "description": "Jurnalisme" },
+              { "id": "070.5", "number": "070.5", "description": "Penerbitan" },
               {
                 "id": "070.9",
                 "number": "070.9",
-                "description": "Historical and persons treatment of journalism and newspapers"
+                "description": "Perawatan historis dan tokoh jurnalisme dan surat kabar"
               }
             ]
           },
-          { "id": "071", "number": "071", "description": "In North America" },
+          { "id": "071", "number": "071", "description": "Di Amerika Utara" },
           {
             "id": "072",
             "number": "072",
-            "description": "In British Isles; In England"
+            "description": "Di Kepulauan Inggris; Di Inggris"
           },
           {
             "id": "073",
             "number": "073",
-            "description": "In central Europe; In Germany"
+            "description": "Di Eropa Tengah; Di Jerman"
           },
           {
             "id": "074",
             "number": "074",
-            "description": "In France and Monaco"
+            "description": "Di Prancis dan Monako"
           },
           {
             "id": "075",
             "number": "075",
-            "description": "In Italy and adjacent territories"
+            "description": "Di Italia dan wilayah sekitarnya"
           },
           {
             "id": "076",
             "number": "076",
-            "description": "In Iberian Peninsula and adjacent islands"
+            "description": "Di Semenanjung Iberia dan pulau sekitarnya"
           },
           {
             "id": "077",
             "number": "077",
-            "description": "In eastern Europe; In Soviet Union"
+            "description": "Di Eropa Timur; Di Uni Soviet"
           },
-          { "id": "078", "number": "078", "description": "In Scandinavia" },
-          { "id": "079", "number": "079", "description": "In other areas" }
+          { "id": "078", "number": "078", "description": "Di Skandinavia" },
+          { "id": "079", "number": "079", "description": "Di wilayah lainnya" }
         ]
       },
       {
         "id": "08x",
         "number": "080",
-        "description": "General collections",
+        "description": "Koleksi umum",
         "subordinates": [
           {
             "id": "080",
             "number": "080",
-            "description": "General collections",
+            "description": "Koleksi umum",
             "subordinates": [
               {
                 "id": "080.9",
                 "number": "080.9",
-                "description": "Historical, geographic, persons treatment"
+                "description": "Perawatan historis, geografis, tokoh"
               }
             ]
           },
-          { "id": "081", "number": "081", "description": "American" },
-          { "id": "082", "number": "082", "description": "In English" },
+          { "id": "081", "number": "081", "description": "Amerika" },
+          {
+            "id": "082",
+            "number": "082",
+            "description": "Dalam bahasa Inggris"
+          },
           {
             "id": "083",
             "number": "083",
-            "description": "In other Germanic languages"
+            "description": "Dalam bahasa Jermanik lainnya"
           },
           {
             "id": "084",
             "number": "084",
-            "description": "In French, Provençal, Catalon"
+            "description": "Dalam bahasa Prancis, Provençal, Catalan"
           },
           {
             "id": "085",
             "number": "085",
-            "description": "In Italian, Romanian, Rhaeto-Romanic"
+            "description": "Dalam bahasa Italia, Rumania, Rhaeto-Romanic"
           },
           {
             "id": "086",
             "number": "086",
-            "description": "In Spanish and Portuguese"
+            "description": "Dalam bahasa Spanyol dan Portugis"
           },
           {
             "id": "087",
             "number": "087",
-            "description": "In Slavic Languages"
+            "description": "Dalam bahasa Slavia"
           },
           {
             "id": "088",
             "number": "088",
-            "description": "In Scandinavian languages"
+            "description": "Dalam bahasa Skandinavia"
           },
-          { "id": "089", "number": "089", "description": "In other languages" }
+          {
+            "id": "089",
+            "number": "089",
+            "description": "Dalam bahasa lainnya"
+          }
         ]
       },
       {
         "id": "09x",
         "number": "090",
-        "description": "Manuscripts and rare books",
+        "description": "Naskah dan buku langka",
         "subordinates": [
           {
             "id": "090",
             "number": "090",
-            "description": "Manuscripts and rare books"
+            "description": "Naskah dan buku langka"
           },
-          { "id": "091", "number": "091", "description": "Manuscripts" },
-          { "id": "092", "number": "092", "description": "Block books" },
+          { "id": "091", "number": "091", "description": "Naskah" },
+          { "id": "092", "number": "092", "description": "Buku blok" },
           { "id": "093", "number": "093", "description": "Incunabula" },
-          { "id": "094", "number": "094", "description": "Printed books" },
+          { "id": "094", "number": "094", "description": "Buku cetak" },
           {
             "id": "095",
             "number": "095",
-            "description": "Books notable for bindings"
+            "description": "Buku terkenal karena penjilidan"
           },
           {
             "id": "096",
             "number": "096",
-            "description": "Books notable for illustrations"
+            "description": "Buku terkenal karena ilustrasi"
           },
           {
             "id": "097",
             "number": "097",
-            "description": "Books notable for ownership or origin"
+            "description": "Buku terkenal karena kepemilikan atau asal usul"
           },
           {
             "id": "098",
             "number": "098",
-            "description": "Prohibited works, forgeries, hoaxes"
+            "description": "Karya terlarang, pemalsuan, penipuan"
           },
           {
             "id": "099",
             "number": "099",
-            "description": "Books notable for format"
+            "description": "Buku terkenal karena format"
           }
         ]
       }
