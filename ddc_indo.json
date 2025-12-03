@@ -2078,7 +2078,252 @@
           {
             "id": "297",
             "number": "297",
-            "description": "Islam dan agama-agama yang berasal darinya"
+            "description": "Islam dan agama-agama yang berasal darinya",
+            "subordinates": [
+              {
+                "id": "297.1",
+                "number": "297.1",
+                "description": "Al-Qur'an",
+                "subordinates": [
+                  {
+                    "id": "297.11",
+                    "number": "297.11",
+                    "description": "Teks dan manuskrip Al-Qur’an"
+                  },
+                  {
+                    "id": "297.12",
+                    "number": "297.12",
+                    "description": "Pembacaan Al-Qur’an (Tajwid)"
+                  },
+                  {
+                    "id": "297.13",
+                    "number": "297.13",
+                    "description": "Tafsir dan komentar Al-Qur’an"
+                  },
+                  {
+                    "id": "297.14",
+                    "number": "297.14",
+                    "description": "Ilmu-ilmu Al-Qur’an"
+                  }
+                ]
+              },
+              {
+                "id": "297.2",
+                "number": "297.2",
+                "description": "Hadis",
+                "subordinates": [
+                  {
+                    "id": "297.21",
+                    "number": "297.21",
+                    "description": "Kumpulan-kumpulan hadis"
+                  },
+                  {
+                    "id": "297.22",
+                    "number": "297.22",
+                    "description": "Ilmu hadis (Musthalah al-Hadith)"
+                  },
+                  {
+                    "id": "297.23",
+                    "number": "297.23",
+                    "description": "Biografi perawi (Rijal al-Hadith)"
+                  }
+                ]
+              },
+              {
+                "id": "297.3",
+                "number": "297.3",
+                "description": "Hukum Islam (Fiqih)",
+                "subordinates": [
+                  {
+                    "id": "297.31",
+                    "number": "297.31",
+                    "description": "Dasar-dasar hukum Islam (Ushul al-Fiqh)"
+                  },
+                  {
+                    "id": "297.32",
+                    "number": "297.32",
+                    "description": "Ibadah"
+                  },
+                  {
+                    "id": "297.33",
+                    "number": "297.33",
+                    "description": "Muamalah (hubungan sosial / transaksi)"
+                  },
+                  {
+                    "id": "297.34",
+                    "number": "297.34",
+                    "description": "Hukum keluarga (Ahwal al-Syakhshiyyah)"
+                  },
+                  {
+                    "id": "297.35",
+                    "number": "297.35",
+                    "description": "Hukum pidana Islam (Jinayah)"
+                  },
+                  {
+                    "id": "297.36",
+                    "number": "297.36",
+                    "description": "Hukum ekonomi Islam"
+                  }
+                ]
+              },
+              {
+                "id": "297.4",
+                "number": "297.4",
+                "description": "Teologi Islam (‘Aqidah)",
+                "subordinates": [
+                  {
+                    "id": "297.41",
+                    "number": "297.41",
+                    "description": "Keimanan kepada Allah dan sifat-sifat-Nya"
+                  },
+                  {
+                    "id": "297.42",
+                    "number": "297.42",
+                    "description": "Kenabian (Nubuwwah)"
+                  },
+                  {
+                    "id": "297.43",
+                    "number": "297.43",
+                    "description": "Malaikat, kitab, dan rasul"
+                  },
+                  {
+                    "id": "297.44",
+                    "number": "297.44",
+                    "description": "Akhirat, kebangkitan, dan hari pengadilan"
+                  },
+                  {
+                    "id": "297.45",
+                    "number": "297.45",
+                    "description": "Takdir dan ketetapan Allah (Qada’ dan Qadar)"
+                  }
+                ]
+              },
+              {
+                "id": "297.5",
+                "number": "297.5",
+                "description": "Tasawuf (Sufisme)",
+                "subordinates": [
+                  {
+                    "id": "297.51",
+                    "number": "297.51",
+                    "description": "Filsafat dan prinsip-prinsip tasawuf"
+                  },
+                  {
+                    "id": "297.52",
+                    "number": "297.52",
+                    "description": "Aliran dan tarekat tasawuf"
+                  },
+                  {
+                    "id": "297.53",
+                    "number": "297.53",
+                    "description": "Amalan, ritual, dan etika tasawuf"
+                  }
+                ]
+              },
+              {
+                "id": "297.6",
+                "number": "297.6",
+                "description": "Sejarah Islam",
+                "subordinates": [
+                  {
+                    "id": "297.61",
+                    "number": "297.61",
+                    "description": "Sirah Nabi Muhammad"
+                  },
+                  {
+                    "id": "297.62",
+                    "number": "297.62",
+                    "description": "Masa Khulafaur Rasyidin"
+                  },
+                  {
+                    "id": "297.63",
+                    "number": "297.63",
+                    "description": "Kekhalifahan dan dinasti Islam"
+                  },
+                  {
+                    "id": "297.64",
+                    "number": "297.64",
+                    "description": "Penyebaran Islam"
+                  }
+                ]
+              },
+              {
+                "id": "297.7",
+                "number": "297.7",
+                "description": "Aliran dan mazhab dalam Islam",
+                "subordinates": [
+                  {
+                    "id": "297.71",
+                    "number": "297.71",
+                    "description": "Mazhab Sunni (Hanafi, Maliki, Syafi’i, Hanbali)"
+                  },
+                  {
+                    "id": "297.72",
+                    "number": "297.72",
+                    "description": "Aliran Syiah (Imamiyah, Ismailiyah, Zaidiyah)"
+                  },
+                  {
+                    "id": "297.73",
+                    "number": "297.73",
+                    "description": "Khawarij dan Ibadhi"
+                  },
+                  {
+                    "id": "297.74",
+                    "number": "297.74",
+                    "description": "Gerakan Islam modern"
+                  }
+                ]
+              },
+              {
+                "id": "297.8",
+                "number": "297.8",
+                "description": "Praktik dan pengamalan dalam Islam",
+                "subordinates": [
+                  {
+                    "id": "297.81",
+                    "number": "297.81",
+                    "description": "Ritual harian dan ibadah"
+                  },
+                  {
+                    "id": "297.82",
+                    "number": "297.82",
+                    "description": "Hari raya dan peringatan keagamaan"
+                  },
+                  {
+                    "id": "297.83",
+                    "number": "297.83",
+                    "description": "Etika dan akhlak"
+                  }
+                ]
+              },
+              {
+                "id": "297.9",
+                "number": "297.9",
+                "description": "Peradaban dan kebudayaan Islam",
+                "subordinates": [
+                  {
+                    "id": "297.91",
+                    "number": "297.91",
+                    "description": "Seni dan arsitektur Islam"
+                  },
+                  {
+                    "id": "297.92",
+                    "number": "297.92",
+                    "description": "Pendidikan dalam tradisi Islam"
+                  },
+                  {
+                    "id": "297.93",
+                    "number": "297.93",
+                    "description": "Filsafat Islam"
+                  },
+                  {
+                    "id": "297.94",
+                    "number": "297.94",
+                    "description": "Sastra dan puisi Islam"
+                  }
+                ]
+              }
+            ]
           },
           { "id": "298", "number": "298", "description": "" },
           { "id": "299", "number": "299", "description": "Agama lainnya" }
