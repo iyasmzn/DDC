@@ -1260,370 +1260,386 @@
   {
     "id": "2xx",
     "number": "200",
-    "description": "Religion",
+    "description": "Agama",
     "subordinates": [
       {
         "id": "20x",
         "number": "200",
-        "description": "Generalities",
+        "description": "Hal-hal umum",
         "subordinates": [
           {
             "id": "200.1",
             "number": "200.1",
-            "description": "Philosophy and theory of religion"
+            "description": "Filsafat dan teori agama"
           },
           {
             "id": "200.8",
             "number": "200.8",
-            "description": "Religion with respect to kinds of persons"
+            "description": "Agama sehubungan dengan jenis-jenis orang"
           },
           {
             "id": "200.9",
             "number": "200.9",
-            "description": "Historical, geographic, persons treatment of religion"
+            "description": "Perlakuan sejarah, geografis, dan tokoh dalam agama"
           },
           {
             "id": "201",
             "number": "201",
-            "description": "Philosophy of Christianity"
+            "description": "Filsafat Kekristenan"
           },
           {
             "id": "202",
             "number": "202",
-            "description": "Miscellany of Christianity"
+            "description": "Aneka hal mengenai Kekristenan"
           },
           {
             "id": "203",
             "number": "203",
-            "description": "Dictionaries of Christianity"
+            "description": "Kamus Kekristenan"
           },
-          { "id": "204", "number": "204", "description": "Special topics" },
+          {
+            "id": "204",
+            "number": "204",
+            "description": "Topik-topik khusus"
+          },
           {
             "id": "205",
             "number": "205",
-            "description": "Serial publications of Christianity"
+            "description": "Publikasi berkala Kekristenan"
           },
           {
             "id": "206",
             "number": "206",
-            "description": "Organizations of Christianity"
+            "description": "Organisasi Kekristenan"
           },
           {
             "id": "207",
             "number": "207",
-            "description": "Education, research in Christianity"
+            "description": "Pendidikan dan penelitian dalam Kekristenan"
           },
           {
             "id": "208",
             "number": "208",
-            "description": "Kinds of persons in Christianity"
+            "description": "Jenis-jenis orang dalam Kekristenan"
           },
           {
             "id": "209",
             "number": "209",
-            "description": "History and geography of Christianity"
+            "description": "Sejarah dan geografi Kekristenan"
           }
         ]
       },
       {
         "id": "21x",
         "number": "210",
-        "description": "Natural theology",
+        "description": "Teologi natural",
         "subordinates": [
-          { "id": "210", "number": "210", "description": "Natural theology" },
-          { "id": "211", "number": "211", "description": "Concepts of God" },
+          { "id": "210", "number": "210", "description": "Teologi natural" },
+          {
+            "id": "211",
+            "number": "211",
+            "description": "Konsep-konsep tentang Tuhan"
+          },
           {
             "id": "212",
             "number": "212",
-            "description": "Existence, attributes of God"
+            "description": "Keberadaan dan sifat-sifat Tuhan"
           },
-          { "id": "213", "number": "213", "description": "Creation" },
-          { "id": "214", "number": "214", "description": "Theodicy" },
+          { "id": "213", "number": "213", "description": "Penciptaan" },
+          { "id": "214", "number": "214", "description": "Teodisi" },
           {
             "id": "215",
             "number": "215",
-            "description": "Science and religion"
+            "description": "Ilmu pengetahuan dan agama"
           },
-          { "id": "216", "number": "216", "description": "Good and evil" },
+          {
+            "id": "216",
+            "number": "216",
+            "description": "Kebaikan dan kejahatan"
+          },
           { "id": "217", "number": "217", "description": "" },
-          { "id": "218", "number": "218", "description": "Humankind" },
+          { "id": "218", "number": "218", "description": "Manusia" },
           { "id": "219", "number": "219", "description": "" }
         ]
       },
       {
         "id": "22x",
         "number": "220",
-        "description": "Bible",
+        "description": "Alkitab",
         "subordinates": [
           {
             "id": "220",
             "number": "220",
-            "description": "Bible",
+            "description": "Alkitab",
             "subordinates": [
               {
                 "id": "220.1",
                 "number": "220.1",
-                "description": "Origins and authenticity"
+                "description": "Asal-usul dan keaslian"
               },
               {
                 "id": "220.3",
                 "number": "220.3",
-                "description": "Encyclopedias and topical dictionaries"
+                "description": "Ensiklopedia dan kamus topikal"
               },
               {
                 "id": "220.4",
                 "number": "220.4",
-                "description": "Original texts, early versions, early translations"
+                "description": "Teks asli, versi awal, dan terjemahan awal"
               },
               {
                 "id": "220.5",
                 "number": "220.5",
-                "description": "Modern versions and translations"
+                "description": "Versi dan terjemahan modern"
               },
               {
                 "id": "220.6",
                 "number": "220.6",
-                "description": "Interpretation and criticism (Exegesis)"
+                "description": "Penafsiran dan kritik (Eksegesis)"
               },
               {
                 "id": "220.7",
                 "number": "220.7",
-                "description": "Commentaries"
+                "description": "Komentar"
               },
               {
                 "id": "220.8",
                 "number": "220.8",
-                "description": "Nonreligious subjects treated in Bible"
+                "description": "Subjek nonagama yang dibahas dalam Alkitab"
               },
               {
                 "id": "220.9",
                 "number": "220.9",
-                "description": "Geography, history, chronology, persons of Bible lands in Bible times"
+                "description": "Geografi, sejarah, kronologi, dan tokoh-tokoh negeri-negeri Alkitab pada masa Alkitab"
               }
             ]
           },
-          { "id": "221", "number": "221", "description": "Old Testament" },
+          { "id": "221", "number": "221", "description": "Perjanjian Lama" },
           {
             "id": "222",
             "number": "222",
-            "description": "Historical books of Old Testament"
+            "description": "Kitab-kitab sejarah Perjanjian Lama"
           },
           {
             "id": "223",
             "number": "223",
-            "description": "Poetic books of Old Testament"
+            "description": "Kitab-kitab puitis Perjanjian Lama"
           },
           {
             "id": "224",
             "number": "224",
-            "description": "Prophetic books of Old Testament"
+            "description": "Kitab-kitab nabi Perjanjian Lama"
           },
-          { "id": "225", "number": "225", "description": "New Testament" },
+          { "id": "225", "number": "225", "description": "Perjanjian Baru" },
           {
             "id": "226",
             "number": "226",
-            "description": "Gospels and Acts",
+            "description": "Injil dan Kisah Para Rasul",
             "subordinates": [
-              { "id": "226.2", "number": "226.2", "description": "Matthew" },
-              { "id": "226.3", "number": "226.3", "description": "Mark" },
-              { "id": "226.4", "number": "226.4", "description": "Luke" },
-              { "id": "226.5", "number": "226.5", "description": "John" },
+              { "id": "226.2", "number": "226.2", "description": "Matius" },
+              { "id": "226.3", "number": "226.3", "description": "Markus" },
+              { "id": "226.4", "number": "226.4", "description": "Lukas" },
+              { "id": "226.5", "number": "226.5", "description": "Yohanes" },
               {
                 "id": "226.6",
                 "number": "226.6",
-                "description": "Acts of the Apostles"
+                "description": "Kisah Para Rasul"
               },
-              { "id": "226.7", "number": "226.7", "description": "Miracles" },
-              { "id": "226.8", "number": "226.8", "description": "Parables" },
+              { "id": "226.7", "number": "226.7", "description": "Mukjizat" },
+              {
+                "id": "226.8",
+                "number": "226.8",
+                "description": "Perumpamaan"
+              },
               {
                 "id": "226.9",
                 "number": "226.9",
-                "description": "Sermon on the Mount"
+                "description": "Khotbah di Bukit"
               }
             ]
           },
-          { "id": "227", "number": "227", "description": "Epistles" },
+          { "id": "227", "number": "227", "description": "Surat-surat" },
           {
             "id": "228",
             "number": "228",
-            "description": "Revelation (Apocalypse)"
+            "description": "Wahyu (Apokalips)"
           },
           {
             "id": "229",
             "number": "229",
-            "description": "Apocrypha and pseudepigrapha"
+            "description": "Apokrifa dan pseude­pigrafa"
           }
         ]
       },
       {
         "id": "23x",
         "number": "230",
-        "description": "Christian theology",
+        "description": "Teologi Kristen",
         "subordinates": [
-          { "id": "230", "number": "230", "description": "Christian theology" },
-          { "id": "231", "number": "231", "description": "God" },
+          { "id": "230", "number": "230", "description": "Teologi Kristen" },
+          { "id": "231", "number": "231", "description": "Tuhan" },
           {
             "id": "231.7",
             "number": "231.7",
-            "description": "Relation to the world"
+            "description": "Hubungan dengan dunia"
           },
           {
             "id": "232",
             "number": "232",
-            "description": "Jesus Christ and his family",
+            "description": "Yesus Kristus dan keluarganya",
             "subordinates": [
               {
                 "id": "232.9",
                 "number": "232.9",
-                "description": "Family and life of Jesus"
+                "description": "Keluarga dan kehidupan Yesus"
               }
             ]
           },
-          { "id": "233", "number": "233", "description": "Humankind" },
+          { "id": "233", "number": "233", "description": "Manusia" },
           {
             "id": "234",
             "number": "234",
-            "description": "Salvation (Soteriology) and grace"
+            "description": "Keselamatan (Soteriologi) dan rahmat"
           },
-          { "id": "235", "number": "235", "description": "Spiritual beings" },
-          { "id": "236", "number": "236", "description": "Eschatology" },
+          { "id": "235", "number": "235", "description": "Makhluk spiritual" },
+          { "id": "236", "number": "236", "description": "Eskatologi" },
           { "id": "237", "number": "237", "description": "" },
           {
             "id": "238",
             "number": "238",
-            "description": "Creeds and catechisms"
+            "description": "Pengakuan iman dan katekismus"
           },
           {
             "id": "239",
             "number": "239",
-            "description": "Apologetics and polemics"
+            "description": "Apologetika dan polemik"
           }
         ]
       },
       {
         "id": "24x",
         "number": "240",
-        "description": "Christian moral and devotional theology",
+        "description": "Teologi moral dan devosional Kristen",
         "subordinates": [
           {
             "id": "240",
             "number": "240",
-            "description": "Christian moral and devotional theology"
+            "description": "Teologi moral dan devosional Kristen"
           },
           {
             "id": "241",
             "number": "241",
-            "description": "Moral theology",
+            "description": "Teologi moral",
             "subordinates": [
               {
                 "id": "241.5",
                 "number": "241.5",
-                "description": "Codes of conduct"
+                "description": "Kode etik"
               }
             ]
           },
           {
             "id": "242",
             "number": "242",
-            "description": "Devotional literature"
+            "description": "Literatur devosional"
           },
           {
             "id": "243",
             "number": "243",
-            "description": "Evangelistic writings for individuals"
+            "description": "Tulisan penginjilan untuk individu"
           },
           { "id": "244", "number": "244", "description": "" },
-          { "id": "245", "number": "245", "description": "Texts of hymns" },
+          { "id": "245", "number": "245", "description": "Teks himne" },
           {
             "id": "246",
             "number": "246",
-            "description": "Use of art in Christianity"
+            "description": "Penggunaan seni dalam Kekristenan"
           },
           {
             "id": "247",
             "number": "247",
-            "description": "Church furnishings and articles"
+            "description": "Perlengkapan dan benda gereja"
           },
           {
             "id": "248",
             "number": "248",
-            "description": "Christian experience, practice, life",
+            "description": "Pengalaman, praktik, dan kehidupan Kristen",
             "subordinates": [
               {
                 "id": "248.2",
                 "number": "248.2",
-                "description": "Religious experience"
+                "description": "Pengalaman beragama"
               },
-              { "id": "248.3", "number": "248.3", "description": "Worship" },
+              { "id": "248.3", "number": "248.3", "description": "Ibadah" },
               {
                 "id": "248.4",
                 "number": "248.4",
-                "description": "Christian life and practice"
+                "description": "Kehidupan dan praktik Kristen"
               },
               {
                 "id": "248.8",
                 "number": "248.8",
-                "description": "Guides to Christian life for specific classes of persons"
+                "description": "Panduan kehidupan Kristen untuk kelompok tertentu"
               }
             ]
           },
           {
             "id": "249",
             "number": "249",
-            "description": "Christian observances in family life"
+            "description": "Perayaan Kristen dalam kehidupan keluarga"
           }
         ]
       },
       {
         "id": "25x",
         "number": "250",
-        "description": "Christian orders and local church",
+        "description": "Ordo Kristen dan gereja lokal",
         "subordinates": [
           {
             "id": "250",
             "number": "250",
-            "description": "Christian orders and local church"
+            "description": "Ordo Kristen dan gereja lokal"
           },
           {
             "id": "251",
             "number": "251",
-            "description": "Preaching (Homiletics)"
+            "description": "Khotbah (Homiletika)"
           },
-          { "id": "252", "number": "252", "description": "Texts of sermons" },
+          { "id": "252", "number": "252", "description": "Teks khotbah" },
           {
             "id": "253",
             "number": "253",
-            "description": "Pastoral office (Pastoral theology)",
+            "description": "Pelayanan pastoral (Teologi pastoral)",
             "subordinates": [
               {
                 "id": "253.5",
                 "number": "253.5",
-                "description": "Counseling and spiritual direction"
+                "description": "Konseling dan bimbingan rohani"
               }
             ]
           },
           {
             "id": "254",
             "number": "254",
-            "description": "Parish goverment and administration",
+            "description": "Pemerintahan dan administrasi paroki",
             "subordinates": [
               {
                 "id": "254.3",
                 "number": "254.3",
-                "description": "Use of communications media"
+                "description": "Penggunaan media komunikasi"
               },
               {
                 "id": "254.4",
                 "number": "254.4",
-                "description": "Public relations and publicity"
+                "description": "Hubungan masyarakat dan publisitas"
               },
-              { "id": "254.8", "number": "254.8", "description": "Finance" }
+              { "id": "254.8", "number": "254.8", "description": "Keuangan" }
             ]
           },
           {
             "id": "255",
             "number": "255",
-            "description": "Religious congregations and orders"
+            "description": "Kongregasi dan ordo keagamaan"
           },
           { "id": "256", "number": "256", "description": "" },
           { "id": "257", "number": "257", "description": "" },
@@ -1631,251 +1647,251 @@
           {
             "id": "259",
             "number": "259",
-            "description": "Activities of the local church"
+            "description": "Kegiatan gereja lokal"
           }
         ]
       },
       {
         "id": "26x",
         "number": "260",
-        "description": "Christian social theology",
+        "description": "Teologi sosial Kristen",
         "subordinates": [
           {
             "id": "260",
             "number": "260",
-            "description": "Christian social theology",
+            "description": "Teologi sosial Kristen",
             "subordinates": [
               {
                 "id": "260.9",
                 "number": "260.9",
-                "description": "Historical, geographic, persons treatment"
+                "description": "Perlakuan sejarah, geografis, dan tokoh"
               }
             ]
           },
           {
             "id": "261",
             "number": "261",
-            "description": "Social theology",
+            "description": "Teologi sosial",
             "subordinates": [
               {
                 "id": "261.2",
                 "number": "261.2",
-                "description": "Christianity and other systems of belief"
+                "description": "Kekristenan dan sistem kepercayaan lain"
               },
               {
                 "id": "261.5",
                 "number": "261.5",
-                "description": "Christianity and secular disciplines"
+                "description": "Kekristenan dan disiplin sekuler"
               },
               {
                 "id": "261.7",
                 "number": "261.7",
-                "description": "Christianity and political affairs"
+                "description": "Kekristenan dan urusan politik"
               },
               {
                 "id": "261.8",
                 "number": "261.8",
-                "description": "Christianity and socioeconomic problems"
+                "description": "Kekristenan dan masalah sosial-ekonomi"
               }
             ]
           },
           {
             "id": "262",
             "number": "262",
-            "description": "Ecclesiology",
+            "description": "Eklesiologi",
             "subordinates": [
               {
                 "id": "262.9",
                 "number": "262.9",
-                "description": "Church law and discipline"
+                "description": "Hukum gereja dan disiplin"
               }
             ]
           },
           {
             "id": "263",
             "number": "263",
-            "description": "Times, places of religious observance"
+            "description": "Waktu dan tempat ibadah"
           },
-          { "id": "264", "number": "264", "description": "Public worship" },
+          { "id": "264", "number": "264", "description": "Ibadah umum" },
           {
             "id": "265",
             "number": "265",
-            "description": "Sacraments, other rites and acts"
+            "description": "Sakramen dan ritus lainnya"
           },
-          { "id": "266", "number": "266", "description": "Missions" },
+          { "id": "266", "number": "266", "description": "Misi" },
           {
             "id": "267",
             "number": "267",
-            "description": "Associations for religious work"
+            "description": "Perkumpulan untuk pekerjaan keagamaan"
           },
           {
             "id": "268",
             "number": "268",
-            "description": "Religious education"
+            "description": "Pendidikan agama"
           },
-          { "id": "269", "number": "269", "description": "Spiritual renewal" }
+          { "id": "269", "number": "269", "description": "Pembaharuan rohani" }
         ]
       },
       {
         "id": "27x",
         "number": "270",
-        "description": "Christian church history",
+        "description": "Sejarah gereja Kristen",
         "subordinates": [
           {
             "id": "270",
             "number": "270",
-            "description": "Christian church history",
+            "description": "Sejarah gereja Kristen",
             "subordinates": [
               {
                 "id": "270.1",
                 "number": "270.1",
-                "description": "Apostolic period to 325"
+                "description": "Periode apostolik hingga 325"
               },
               {
                 "id": "270.2",
                 "number": "270.2",
-                "description": "Period of ecumenical councils, 325-787"
+                "description": "Periode konsili ekumenis, 325–787"
               },
               {
                 "id": "270.3",
                 "number": "270.3",
-                "description": "Periods of struggle between papacy and empire, 787-1054"
+                "description": "Periode pergulatan antara kepausan dan kekaisaran, 787–1054"
               },
               {
                 "id": "270.4",
                 "number": "270.4",
-                "description": "Period of papal supremacy, 1054-1200"
+                "description": "Periode supremasi kepausan, 1054–1200"
               },
               {
                 "id": "270.5",
                 "number": "270.5",
-                "description": "Late Middle Ages through the Renaissance, 1200-1517"
+                "description": "Akhir Abad Pertengahan hingga Renaisans, 1200–1517"
               },
               {
                 "id": "270.6",
                 "number": "270.6",
-                "description": "Period of Reformation and Counter-Reformation, 1517-1648"
+                "description": "Masa Reformasi dan Kontra-Reformasi, 1517–1648"
               },
               {
                 "id": "270.7",
                 "number": "270.7",
-                "description": "Period from Peace of Westphalia to the French Revolution, 1648-1789"
+                "description": "Periode dari Perdamaian Westphalia hingga Revolusi Prancis, 1648–1789"
               },
               {
                 "id": "270.8",
                 "number": "270.8",
-                "description": "Modern period, 1789-"
+                "description": "Periode modern, 1789–"
               }
             ]
           },
           {
             "id": "271",
             "number": "271",
-            "description": "Religious orders in church history"
+            "description": "Ordo keagamaan dalam sejarah gereja"
           },
           {
             "id": "272",
             "number": "272",
-            "description": "Persecutions in church history"
+            "description": "Penganiayaan dalam sejarah gereja"
           },
           {
             "id": "273",
             "number": "273",
-            "description": "Heresies in church history"
+            "description": "Bidat dalam sejarah gereja"
           },
           {
             "id": "274",
             "number": "274",
-            "description": "Christian church in Europe"
+            "description": "Gereja Kristen di Eropa"
           },
           {
             "id": "275",
             "number": "275",
-            "description": "Christian church in Asia"
+            "description": "Gereja Kristen di Asia"
           },
           {
             "id": "276",
             "number": "276",
-            "description": "Christian church in Africa"
+            "description": "Gereja Kristen di Afrika"
           },
           {
             "id": "277",
             "number": "277",
-            "description": "Christian church in North America"
+            "description": "Gereja Kristen di Amerika Utara"
           },
           {
             "id": "278",
             "number": "278",
-            "description": "Christian church in South America"
+            "description": "Gereja Kristen di Amerika Selatan"
           },
           {
             "id": "279",
             "number": "279",
-            "description": "Christian church in other areas"
+            "description": "Gereja Kristen di wilayah lainnya"
           }
         ]
       },
       {
         "id": "28x",
         "number": "280",
-        "description": "Christian denominations and sects",
+        "description": "Denominasi dan sekte Kristen",
         "subordinates": [
           {
             "id": "280",
             "number": "280",
-            "description": "Christian denominations and sects",
+            "description": "Denominasi dan sekte Kristen",
             "subordinates": [
               {
                 "id": "280.9",
                 "number": "280.9",
-                "description": "Eastern Orthodox churches"
+                "description": "Gereja Ortodoks Timur"
               }
             ]
           },
           {
             "id": "281",
             "number": "281",
-            "description": "Early church and Eastern churches"
+            "description": "Gereja awal dan gereja-gereja Timur"
           },
           {
             "id": "282",
             "number": "282",
-            "description": "Roman Catholic Church"
+            "description": "Gereja Katolik Roma"
           },
-          { "id": "283", "number": "283", "description": "Anglican churches" },
+          { "id": "283", "number": "283", "description": "Gereja Anglikan" },
           {
             "id": "284",
             "number": "284",
-            "description": "Protestants of Continental origin",
+            "description": "Protestan asal benua Eropa",
             "subordinates": [
               {
                 "id": "284.1",
                 "number": "284.1",
-                "description": "Lutheran churches"
+                "description": "Gereja Lutheran"
               }
             ]
           },
           {
             "id": "285",
             "number": "285",
-            "description": "Presbyterian, Reformed, Congregational",
+            "description": "Presbiterian, Reformasi, Kongregasionalis",
             "subordinates": [
               {
                 "id": "285.7",
                 "number": "285.7",
-                "description": "Reformed churches centered in America"
+                "description": "Gereja-gereja Reformasi berpusat di Amerika"
               },
               {
                 "id": "285.8",
                 "number": "285.8",
-                "description": "Congregationalism"
+                "description": "Kongregasionalisme"
               }
             ]
           },
           {
             "id": "286",
             "number": "286",
-            "description": "Baptist, Disciples of Christ, Adventist"
+            "description": "Baptis, Disciples of Christ, Adventis"
           },
           {
             "id": "286.6",
@@ -1885,19 +1901,19 @@
               {
                 "id": "286.7",
                 "number": "286.7",
-                "description": "Adventist churches"
+                "description": "Gereja-gereja Adventis"
               }
             ]
           },
           {
             "id": "287",
             "number": "287",
-            "description": "Methodist churches; churches uniting Methodist and other denominations; Salvation Army",
+            "description": "Gereja Metodis; gereja yang menggabungkan Metodis dan denominasi lain; Bala Keselamatan",
             "subordinates": [
               {
                 "id": "287.9",
                 "number": "287.9",
-                "description": "Salvation Army; Churches uniting Methodist and other denominations"
+                "description": "Bala Keselamatan; Gereja yang menggabungkan Metodis dan denominasi lain"
               }
             ]
           },
@@ -1905,39 +1921,39 @@
           {
             "id": "289",
             "number": "289",
-            "description": "Other denominations and sects",
+            "description": "Denominasi dan sekte lainnya",
             "subordinates": [
               {
                 "id": "289.1",
                 "number": "289.1",
-                "description": "Unitarian and Universalist churches"
+                "description": "Gereja Unitarian dan Universalis"
               },
               {
                 "id": "289.3",
                 "number": "289.3",
-                "description": "Latter-Day Saints (Mormons)"
+                "description": "Latter-Day Saints (Mormon)"
               },
               {
                 "id": "289.4",
                 "number": "289.4",
-                "description": "Church of the New Jerusalem (Swedenborgianism)"
+                "description": "Gereja New Jerusalem (Swedenborgianisme)"
               },
               {
                 "id": "289.5",
                 "number": "289.5",
-                "description": "Church of Christ, Scientist (Christian Science)"
+                "description": "Gereja Christ Scientist (Christian Science)"
               },
               {
                 "id": "289.6",
                 "number": "289.6",
-                "description": "Society of Friends (Quakers)"
+                "description": "Quaker (Society of Friends)"
               },
               {
                 "id": "289.7",
                 "number": "289.7",
-                "description": "Mennonite churches"
+                "description": "Gereja Mennonite"
               },
-              { "id": "289.9", "number": "289.9", "description": "Others" }
+              { "id": "289.9", "number": "289.9", "description": "Lainnya" }
             ]
           }
         ]
@@ -1945,119 +1961,127 @@
       {
         "id": "29x",
         "number": "290",
-        "description": "Other and comparative religions",
+        "description": "Agama-agama lain dan perbandingan agama",
         "subordinates": [
           {
             "id": "290",
             "number": "290",
-            "description": "Other and comparative religions"
+            "description": "Agama-agama lain dan perbandingan agama"
           },
           {
             "id": "291",
             "number": "291",
-            "description": "Comparative religion",
+            "description": "Perbandingan agama",
             "subordinates": [
               {
                 "id": "291.1",
                 "number": "291.1",
-                "description": "Religious mythology, social theology, interreligious relations and attitudes"
+                "description": "Mitologi agama, teologi sosial, hubungan dan sikap antaragama"
               },
-              { "id": "291.2", "number": "291.2", "description": "Doctrines" },
+              { "id": "291.2", "number": "291.2", "description": "Doktrin" },
               {
                 "id": "291.3",
                 "number": "291.3",
-                "description": "Public worship and other practices"
+                "description": "Ibadah umum dan praktik lainnya"
               },
               {
                 "id": "291.4",
                 "number": "291.4",
-                "description": "Religious experience, life, practice"
+                "description": "Pengalaman, kehidupan, dan praktik beragama"
               },
               {
                 "id": "291.5",
                 "number": "291.5",
-                "description": "Moral theology"
+                "description": "Teologi moral"
               },
               {
                 "id": "291.6",
                 "number": "291.6",
-                "description": "Leaders and organization"
+                "description": "Pemimpin dan organisasi"
               },
               {
                 "id": "291.7",
                 "number": "291.7",
-                "description": "Missions, religious training and education"
+                "description": "Misi, pelatihan dan pendidikan agama"
               },
-              { "id": "291.8", "number": "291.8", "description": "Sources" },
+              {
+                "id": "291.8",
+                "number": "291.8",
+                "description": "Sumber-sumber"
+              },
               {
                 "id": "291.9",
                 "number": "291.9",
-                "description": "Sects and reform movements"
+                "description": "Sekte dan gerakan reformasi"
               }
             ]
           },
           {
             "id": "292",
             "number": "292",
-            "description": "Classical (Greek and Roman) religion"
+            "description": "Agama klasik (Yunani dan Romawi)"
           },
-          { "id": "293", "number": "293", "description": "Germanic religion" },
+          { "id": "293", "number": "293", "description": "Agama Jermanik" },
           {
             "id": "294",
             "number": "294",
-            "description": "Religions of Indic origin",
+            "description": "Agama-agama asal India",
             "subordinates": [
-              { "id": "294.3", "number": "294.3", "description": "Buddhism" },
-              { "id": "294.4", "number": "294.4", "description": "Jainism" },
-              { "id": "294.5", "number": "294.5", "description": "Hinduism" },
-              { "id": "294.6", "number": "294.6", "description": "Sikhism" },
+              { "id": "294.3", "number": "294.3", "description": "Buddhisme" },
+              { "id": "294.4", "number": "294.4", "description": "Jainisme" },
+              { "id": "294.5", "number": "294.5", "description": "Hinduisme" },
+              { "id": "294.6", "number": "294.6", "description": "Sikhisme" },
               {
                 "id": "295",
                 "number": "295",
-                "description": "Zoroastrianism (Mazdaism, Parseeism)"
+                "description": "Zoroastrianisme (Mazdaisme, Parseeisme)"
               }
             ]
           },
           {
             "id": "296",
             "number": "296",
-            "description": "Judaism",
+            "description": "Judaisme",
             "subordinates": [
-              { "id": "296.1", "number": "296.1", "description": "Sources" },
+              {
+                "id": "296.1",
+                "number": "296.1",
+                "description": "Sumber-sumber"
+              },
               {
                 "id": "296.3",
                 "number": "296.3",
-                "description": "Doctrinal, moral, social theology"
+                "description": "Teologi doktrinal, moral, dan sosial"
               },
               {
                 "id": "296.4",
                 "number": "296.4",
-                "description": "Traditions, rites, public services"
+                "description": "Tradisi, ritus, dan layanan umum"
               },
               {
                 "id": "296.6",
                 "number": "296.6",
-                "description": "Leaders, organization, religious education"
+                "description": "Pemimpin, organisasi, pendidikan agama"
               },
               {
                 "id": "296.7",
                 "number": "296.7",
-                "description": "Religious experience, life, practice"
+                "description": "Pengalaman, kehidupan, dan praktik beragama"
               },
               {
                 "id": "296.8",
                 "number": "296.8",
-                "description": "Sects and movements"
+                "description": "Sekte dan gerakan"
               }
             ]
           },
           {
             "id": "297",
             "number": "297",
-            "description": "Islam and religions originating in it"
+            "description": "Islam dan agama-agama yang berasal darinya"
           },
           { "id": "298", "number": "298", "description": "" },
-          { "id": "299", "number": "299", "description": "Other religions" }
+          { "id": "299", "number": "299", "description": "Agama lainnya" }
         ]
       }
     ]
